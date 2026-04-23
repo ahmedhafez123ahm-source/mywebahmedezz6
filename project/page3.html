@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<title>رسالة خاصة</title>
+</head>
+
+<body>
+
+<!-- ❤️ قلوب -->
+<div class="hearts" id="hearts"></div>
+
+<!-- 🎵 موسيقى -->
+<audio id="audio" loop playsinline>
+    <source src="music.mp3">
+</audio>
+
+<!-- 🎧 شريط الموسيقى -->
+<div class="music-bar" id="musicBar">
+    <button onclick="toggleMusic()" id="playBtn">⏸</button>
+    <span>Our Song ❤️</span>
+</div>
+
+<div class="intro-screen page3-intro" id="introScreen">
+    <div class="message">
+        <div id="text"></div>
+    </div>
+    <button class="next-btn return-btn" id="nextBtn" onclick="goHome()" style="display:none">عيدى الرحلة</button>
+</div>
+
+<script src="page3.js"></script>
+
+</body>
+</html>

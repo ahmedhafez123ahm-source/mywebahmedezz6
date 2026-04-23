@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<title>بحبك</title>
+</head>
+
+<body>
+
+<!-- ❤️ قلوب -->
+<div class="hearts" id="hearts"></div>
+
+<div class="intro-screen" id="introScreen">
+    <div class="message">
+        <div id="text"></div>
+        <button class="next-btn" id="nextBtn" onclick="goNext()" style="display:none">Next</button>
+    </div>
+</div>
+<!-- 🎵 موسيقى -->
+<audio id="audio" loop autoplay playsinline>
+    <source src="music.mp3">
+</audio>
+
+<!-- 🎧 شريط الموسيقى -->
+<div class="music-bar" id="musicBar">
+    <button onclick="toggleMusic()" id="playBtn">⏸</button>
+    <span>Bayen Habeait❤️</span>
+</div>
+<!-- 🔗 ربط الجافاسكريبت -->
+<script src="home.js"></script>
+
+</body>
+</html>

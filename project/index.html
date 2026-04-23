@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<title>جاهزة؟ 💗</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Cairo',sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+}
+
+.card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    color:white;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+input{
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    margin-top:10px;
+    width:200px;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>جاهزة يبنوتى؟ 💗</h1>
+    <input type="password" id="pass" placeholder="password">
+    <br>
+    <button onclick="go()">دخول</button>
+    <p id="error"></p>
+</div>
+
+<script>
+function go(){
+    if(document.getElementById("pass").value==="radwa"){
+        localStorage.removeItem('musicTime');
+        localStorage.removeItem('musicPaused');
+        window.location.href="home.html";
+    }else{
+        document.getElementById("error").innerText="الباسورد غلط 😢";
+    }
+}
+</script>
+
+</body>
+</html>

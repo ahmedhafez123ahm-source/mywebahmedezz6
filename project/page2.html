@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<title>ذكرياتنا ❤️</title>
+</head>
+
+<body>
+
+<!-- ❤️ قلوب -->
+<div class="hearts" id="hearts"></div>
+
+<!-- 🎵 موسيقى -->
+<audio id="audio" loop autoplay playsinline>
+    <source src="music.mp3">
+</audio>
+
+<!-- 🎧 شريط الموسيقى -->
+<div class="music-bar" id="musicBar">
+    <button onclick="toggleMusic()" id="playBtn">⏸</button>
+    <span>Our Song ❤️</span>
+</div>
+
+<div class="container">
+    <section class="hero-section">
+        <div class="hero-card">
+            <h1>ذكرياتنا لسه في أول طريقها</h1>
+            <p class="hero-date">أنا عرفتك بتاريخ <span id="heroDate">19 / 8 / 2024</span></p>
+            <p class="hero-note">من أول يوم والتفاصيل بتكبر معانا، وكل لحظة بتتحول لذكرى أحلى.</p>
+        </div>
+    </section>
+
+    <section class="count-section">
+        <div class="counter">
+            <h3>الوقت اللي قضيناه سوا</h3>
+            <div class="timer">
+                <div><span id="y"></span><p>سنة</p></div>
+                <div><span id="mo"></span><p>شهر</p></div>
+                <div><span id="d"></span><p>يوم</p></div>
+                <div><span id="h"></span><p>ساعة</p></div>
+                <div><span id="m"></span><p>دقيقة</p></div>
+                <div><span id="s"></span><p>ثانية</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="image-stack">
+        <div class="photo-frame">
+            <img src="image/img1.jpg" alt="أول ذكرى">
+            <div class="caption-box">بحبك</div>
+        </div>
+        <div class="photo-frame">
+            <img src="image/img2.jpg" alt="أجمل يوم">
+            <div class="caption-box">اول صورة شفتها ليكى</div>
+        </div>
+        <div class="photo-frame">
+            <img src="image/img3.jpg" alt="ذكرى تالتة">
+            <div class="caption-box">اكتر صورة بحبها ليكى</div>
+        </div>
+        <div class="photo-frame">
+            <img src="image/img4.jpg" alt="ذكرى رابعة">
+            <div class="caption-box">كل صورة بتحكي حكاية حلوة من يومنا مع بعض</div>
+        </div>
+    </section>
+    <section class="video-stack">
+        <div class="video-frame">
+            <video controls poster="image/img1.jpg">
+                <source src="video/video1.mp4" type="video/mp4">
+                متصفحك لا يدعم الفيديو.
+            </video>
+            <div class="caption-box">بينا عشرة كبيرة اوى ومواقف كتيرة مرينا بيها</div>
+        </div>
+        <div class="video-frame">
+            <video controls poster="image/img2.jpg">
+                <source src="video/video2.mp4" type="video/mp4">
+                متصفحك لا يدعم الفيديو.
+            </video>
+            <div class="caption-box">وبالنسبالى وجودك وانى اشوفك دوا لكل علة فى حياتى</div>
+        </div>
+    </section>
+    <section class="message-link">
+        <div class="message">
+            <p>دوسى هنا يدودو</p>
+            <button class="next-btn" onclick="window.location.href='page3.html'">Massage</button>
+        </div>
+    </section>
+</div>
+
+<!-- 🔗 ربط الجافاسكريبت -->
+<script src="page2.js"></script>
+
+</body>
+</html>
